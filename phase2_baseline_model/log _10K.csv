@@ -1,0 +1,10 @@
+step,train_loss,val_psnr,val_jpeg_psnr,elapsed_s
+250,0.021154,33.7567,32.8780,398
+step,train_loss,val_psnr,val_jpeg_psnr,elapsed_s
+250,0.021167,33.7261,32.8780,8
+500,0.018335,33.8698,32.8780,87
+step,train_loss,val_psnr,val_jpeg_psnr,elapsed_s
+1,0.360739,7.8187,32.8780,3
+step,train_loss,val_psnr,val_jpeg_psnr,elapsed_s
+5000,0.018286,34.3354,32.8780,183
+10000,0.016385,34.5214,32.8780,331
