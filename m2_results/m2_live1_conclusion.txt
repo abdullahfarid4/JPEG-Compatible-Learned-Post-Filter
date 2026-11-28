@@ -1,3 +1,0 @@
-Plain JPEG: PSNR 29.30, PSNR-B 26.78. The gap of about 2.5 dB reflects strong blocking.
-AR-CNN: PSNR rises by about 1.2 dB, and PSNR-B jumps by about 3.3 dB. Most of its gain comes from removing block artifacts. Its PSNR/PSNR-B gap is now only about 0.4 dB.
-Ours: it beats AR-CNN on every metric, with +0.32 dB PSNR, +0.0064 SSIM, and +0.20 dB PSNR-B. Against raw JPEG that’s about +1.5 dB PSNR and +3.5 dB PSNR-B.

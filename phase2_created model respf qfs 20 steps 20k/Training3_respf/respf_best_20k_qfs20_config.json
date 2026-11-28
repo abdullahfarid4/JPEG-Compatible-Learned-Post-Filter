@@ -1,0 +1,22 @@
+{
+  "model": "respf",
+  "channels": 32,
+  "blocks": 8,
+  "cond": "none",
+  "qfs": [
+    20
+  ],
+  "train_npy": "/kaggle/input/datasets/abdullahfarid4/patches/train_patches.npy",
+  "val_npy": "/kaggle/input/datasets/abdullahfarid4/patches/val_patches.npy",
+  "patch": 64,
+  "bs": 16,
+  "steps": 20000,
+  "lr": 0.001,
+  "loss": "l1",
+  "val_every": 1000,
+  "workers": 2,
+  "seed": 0,
+  "device": "auto",
+  "out": "/kaggle/working/runs/respf_qf20",
+  "resume": null
+}
